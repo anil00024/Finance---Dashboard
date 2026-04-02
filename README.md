@@ -1,4 +1,5 @@
 # Finance Dashboard UI
+Demo link: https://finance-dashboard-anil.netlify.app/
 
 A clean, interactive personal finance dashboard built with **React + Vite + Tailwind CSS + Recharts**.
 
